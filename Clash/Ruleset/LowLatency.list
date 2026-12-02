@@ -1,5 +1,5 @@
 # 内容：高频小请求（控制面 / API / 元数据）——对延迟敏感、对带宽不敏感
-# 数量：5条
+# 数量：7条
 # 注意：本规则集必须排在内容类分组（国外媒体 / GithubContent / Docker / 电报消息）之前，
 #       否则同时命中的域名会被内容分组先接走，本组形同虚设。
 
@@ -15,3 +15,7 @@ DOMAIN-SUFFIX,ghcr.io
 
 # X / Twitter 网页与 API
 DOMAIN-SUFFIX,x.com
+
+# Pinterest（网页/API + 图片 CDN；目标：页面与图片都走低延迟出口）
+DOMAIN-SUFFIX,pinterest.com
+DOMAIN-SUFFIX,pinimg.com
